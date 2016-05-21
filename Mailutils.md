@@ -1,11 +1,14 @@
-# mail
+#mail
+- [Install guide](mailutils#install-guide)
+ - [Arch install](mailutils#arch-install)
+ - [Ubuntu install](mailutils#ubuntu-install)
 
-## Install guide
+##Install guide
 
-### Arch install
+###Arch install
 **Incomplete**
 
-### Ubuntu install
+###Ubuntu install
 ```bash
 sudo apt-get install mailutils
 ```
