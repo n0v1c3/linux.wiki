@@ -15,7 +15,7 @@ No configuration
 sudo apt-get install ssmtp
 sudo vim /etc/ssmtp/ssmtp.conf
 ```
-Add the following to the end of the file see. For more information regarding <google app pass> see [[Google Application Password|google-app-pass]].
+Add the following to the end of the file see. For more information regarding <google app pass> see [[Google Application Password|Google App Pass]].
 ```bash
 AuthUser=<user>@gmail.com
 AuthPass=<google app pass>
