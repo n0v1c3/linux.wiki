@@ -45,7 +45,7 @@ d
 
 
 
-## Password Generation
+##Password Generation
 1. Navigate to [App Passwords](https://security.google.com/settings/security/apppasswords) available in your Google Settings
 2. Scroll to the bottom and select the appropriate application
  - This will generally be Other (Custom name)
