@@ -1,5 +1,5 @@
 # Google Application Password
-- [Password Generation](google-app-pass##password generation)
+- [Password Generation](google-app-pass##password-generation)
 - [Test](google-app-pass#test)
 
 d
