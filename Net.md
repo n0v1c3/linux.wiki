@@ -1,7 +1,7 @@
 # Net
 
 ## Sharing Encrypted IP Address
-**Incomplete**
+**Incomplete** See: `scripts/net/net-public`
 
 ## Virtual Interface
 Adding the following to your `/etc/network/interfaces` file
