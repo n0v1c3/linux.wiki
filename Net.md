@@ -1,5 +1,8 @@
 # Net
 
+## Sharing Encrypted IP Address
+**Incomplete**
+
 ## Virtual Interface
 Adding the following to your `/etc/network/interfaces` file
 ```bash
